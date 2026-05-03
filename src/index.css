@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  @apply min-h-dvh font-sans text-slate-100 antialiased;
+  background-color: #050a12;
+  background-image:
+    radial-gradient(ellipse 100% 80% at 50% -30%, rgba(34, 211, 238, 0.22), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 100% 20%, rgba(167, 139, 250, 0.18), transparent 50%),
+    radial-gradient(ellipse 60% 40% at 0% 80%, rgba(45, 212, 191, 0.12), transparent 45%);
+}
+
+::selection {
+  @apply bg-cyan-500/35 text-white;
+}
